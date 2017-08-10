@@ -13,6 +13,7 @@ The example shows a group with 5 cells (ABCDE), showing the possibility of each 
 Level 2 logic firstly look for any pairs that shared the same possibility, for example A & B. When found, it can be concluded that all the other cells in the group (C, D, E) can never be mapped to 1 & 2, otherwise either A or B would result in no possibility to map to eventually.
 
 Since Cell C has possibility for 2, it is being removed. Result possibility for the group become:
+
     A: 12...
     B: 12...
     C: ..34.
@@ -20,6 +21,7 @@ Since Cell C has possibility for 2, it is being removed. Result possibility for 
     E: ..345
 
 Then Level 2 logic look for triples of cells. Ideally all cells of the triples shared same possibility, so that we can make the same conclusion, but it is not necessary. All it is needed is the union of the possibility of the 3 cells produced exactly 3 possibilities. For example:
+
     A: 12...
     B: 1.3..
     C: .23..
@@ -27,6 +29,7 @@ Then Level 2 logic look for triples of cells. Ideally all cells of the triples s
     E: ...45
 
 The Union of Cells A,B,C produced possibilities of 1,2,3 which has the size of 3, and as a result, the possibility of other cells like D can be removed. Result:
+
     A: 12...
     B: 1.3..
     C: .23..
