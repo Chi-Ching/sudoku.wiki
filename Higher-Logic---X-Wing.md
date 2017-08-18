@@ -1,8 +1,10 @@
-Level 3 logic is also known as X-Wing.
+# X-Wing.
 
 Properties:
 * The X-Wing method remove possibilities, and do not directly confirm the number of a cell.
 * It focus on one number at a time.
+* We compares pattern between rows, and if found, possibilities of some columns are removed.
+* We compares pattern between columns, and if found, possibilities of some rows are removed.
 
 Example:
 
