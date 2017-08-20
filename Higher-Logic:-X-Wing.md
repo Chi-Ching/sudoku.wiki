@@ -1,4 +1,4 @@
-# X-Wing.
+# X-Wing
 
 Properties:
 * The X-Wing method remove possibilities, and do not directly confirm the number of a cell.
