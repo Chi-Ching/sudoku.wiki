@@ -6,7 +6,7 @@ Properties:
 
 Before discussing Square-Row and Square-Column intersection, it is easier to discuss Column-Row Intersection, which is always a single cell. When that cell is filled, the possibility of that number on the other cells from the same row and column would be removed (also for the square, of course).
 
-
+...
 
 
 ## Chains
