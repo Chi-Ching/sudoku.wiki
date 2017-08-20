@@ -1,5 +1,3 @@
-# Level 2 logic - Hidden Pairs
-
 Properties:
 * Hidden Pair method remove possibilities, and do not directly confirm the number of a cell.
 * It targets any of the 27 constraint group
