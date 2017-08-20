@@ -4,7 +4,7 @@ In Sudoku, there are 9 row groups, 9 column groups and 9 square groups.
 
 ## Possibility Matrix
 
-Possibility Matrix is a list of Possibility Maps, showing choices of numbers for cells within a group.
+Possibility Matrix is a list of Possibility Maps<https://github.com/Chi-Ching/sudoku/wiki/Cells#possibility-map>, showing choices of numbers for cells within a group.
 
 For Simplicity, possibility matrix shows only empty cells. Since the number of choices always equals to the number of empty cells, the matrix is always square.
 
