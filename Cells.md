@@ -9,3 +9,11 @@ Given Cell is part of the question. Initially all the other cells are empty, and
 When a cell is not yet filled, a possibility map is maintained for the cell which indicate possible choice for that cell. Initially a cell allows all possibility but the choices would be removed due to constraints (Level one rule) or deduced rules (Level two rules or above).
 
 When an empty cell has only one possibility, the only choice would be filled to the cell.
+
+Example of possibility map:
+
+    A: 123...789
+
+In the example, "A" is the name of the cell, numbers showing the possible choice(s) of the cell and "." is the placeholder for impossible choice(s).
+
+Programmatically, a possibility map is stored as a bitmap. For sudoku, it is usually stored as an unsigned short (16-bit) integer.
