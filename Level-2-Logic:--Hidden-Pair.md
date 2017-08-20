@@ -1,5 +1,5 @@
 Properties:
-* Hidden Pair method remove possibilities, and do not directly confirm the number of a cell.
+* It removes possibilities, and do not directly confirm the number of a cell.
 * It targets any of the 27 constraint group
 * It requires reading multiple numbers at the same time
 
